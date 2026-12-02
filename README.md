@@ -138,7 +138,6 @@ These credentials are intended only for demonstration purposes and should not be
 | Rishi Vanka | Data Management & Analysis |
 | Ankit Raj | Testing & Integration |
 | Chanakya Borah | User Interaction & Menu Design |
-| Vishnu | Task Management & Documentation |
 
 ## Learning Outcomes
 
