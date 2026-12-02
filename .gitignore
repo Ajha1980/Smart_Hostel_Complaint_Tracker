@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Smart Hostel Complaint Tracker - Generated Data
+complaints.csv
+complaint_report.csv
+
+# macOS
+.DS_Store
